@@ -3,71 +3,106 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fortopolio | Raihan</title>
+    <title>Website Portofolio Raihan</title>
 </head>
 <body>
-    <header>
-    <nav>
-        <a href="#home" class="logo">RAIHAN.</a>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a href="#home" class="brand">
+                <span class="brand-mark">R.</span>
+                <span>raihan<span class="brand-dot">.</span></span>
+            </a>
+            
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="menu-button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
 
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-</header>
-<main>
-        <!-- HERO SECTION -->
-        <section id="home" class="hero section">
-            <div class="container hero-content">
-                <div class="hero-text">
-                    <p class="subtitle">HALO, SELAMAT DATANG!</p>
-                    <h1>I'm <span>Raihan</span></h1>
-                    <h2>Informatics Student</h2>
+            <nav class="navigation" aria-label="Navigasi utama">
+                <a href="#home">Beranda</a>
+                <a href="#about">Tentang</a>
+                <a href="#skills">Keahlian</a>
+                <a href="#projects">Proyek</a>
+                <a href="#contact" class="nav-contact">Hubungi Saya ↗ </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero section" id="home">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">
+                        INFORMATICS STUDENT
+                    </p>
+                    <h1>
+                        Hallo!,
+                        <br>
+                        I'm
+                        <span class="accent-text">RAIHAN</span>
+                    </h1>
+
                     <p class="hero-description">
-                        Saya adalah seseorang yang memiliki ketertarikan
-                        dalam dunia teknologi, desain, dan pengembangan
-                        website. Saya senang mempelajari hal baru dan
-                        mengembangkan kemampuan melalui berbagai proyek.
+                        Saya adalah mahasiswa teknik
+                        Informatika yang tertarik pada dunia teknologi,
+                        desain web, dan pengembangan digital.
                     </p>
 
-        <!-- ABOUT SECTION -->
-        <section id="about" class="about section">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="subtitle">KENALI SAYA</p>
-                    <h2>About <span>Me</span></h2>
+                    <div class="hero-actions">
+                        <a href="#projects" class="button button-primary">
+                            Lihat Proyek ↗
+                        </a>
+                        <a href="#about" class="button button-quiet">
+                            Kenali Saya ↓
+                        </a>
+                    </div>
+                    <div class="hero-meta">
+                        <span>01 / 05</span>
+                        <span class="meta-line"></span>
+                        <span>PORTFOLIO 2026</span>
+                    </div>
                 </div>
 
-                <div class="about-content">
-                    <div class="about-image">
-                        <img src="images/profile.jpg" alt="Potret Raihan">
+                <!-- Ilustrasi Hero -->
+
+                <div class="hero-art">
+                    <div class="art-orbit orbit-one"></div>
+                    <div class="art-orbit orbit-two"></div>
+                    <div class="art-card">
+                        <div class="art-card-top">
+                            <span>CREATIVE / TECH</span>
+                            <span>● ● ●</span>
+                        </div>
+
+                        <div class="avatar-shape">
+                            R<span>.</span>
+                        </div>
+
+                        <p class="art-caption">
+                            Curious mind.
+                            <br>
+                            <strong>Learning by building.</strong>
+                        </p>
+
+                        <div class="art-card-bottom">
+                            <span>INFORMATIKA</span>
+                            <span>2026—</span>
+                        </div>
                     </div>
 
-                    <div class="about-text">
-                        <h3>Halo, saya Raihan!</h3>
-                        <p>
-                            Saya merupakan mahasiswa yang sedang mengembangkan
-                            kemampuan di bidang teknologi informasi, khususnya
-                            dalam pembuatan website.
-                        </p>
-                        <p>
-                            Saya percaya bahwa proses belajar merupakan
-                            perjalanan yang tidak pernah berhenti. Karena itu,
-                            saya terus mencoba hal baru, meningkatkan
-                            keterampilan, dan mengerjakan proyek untuk
-                            mendapatkan pengalaman.
-                        </p>
-
-                        <div class="about-info">
-                            <p><strong>Nama:</strong> Raihan</p>
-                            <p><strong>Status:</strong> Mahasiswa</p>
-                            <p><strong>Bidang:</strong> Web Development</p>
-                            <p><strong>Domisili:</strong> Indonesia</p>
-                        </div>
+                    <span class="floating-tag tag-code">
+                        &lt;/&gt; HTML + CSS
+                    </span>
+                    <span class="floating-tag tag-idea">
+                        IDE → REALITA
+                    </span>
+                    <span class="sparkle sparkle-one">✳</span>
+                    <span class="sparkle sparkle-two">✦</span>
+                </div>
+            </div>
+        </section>
 
 
 </body>
