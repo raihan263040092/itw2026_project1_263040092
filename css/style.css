@@ -141,3 +141,325 @@ button, input,textarea {
 .menu-button {
     display: none;
 }
+
+
+/* =========================================
+   3. HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding-top: 90px;
+    padding-bottom: 100px;
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 58px;
+}
+
+.eyebrow {
+    margin-bottom: 22px;
+    color: var(--color-primary);
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .14em;
+}
+
+.hero h1 {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 6vw, 5.35rem);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -.075em;
+}
+
+.hero-description {
+    max-width: 520px;
+    margin: 26px 0 30px;
+    color: var(--color-muted);
+    font-size: 1.05rem;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+/* Buttons */
+
+.button {
+    min-height: 50px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 0 22px;
+    border: none;
+    border-radius: 999px;
+    font-size: .88rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        background .25s ease;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+}
+
+.button-primary {
+    color: white;
+    background: var(--color-primary);
+    box-shadow:
+        0 10px 24px rgba(56, 88, 214, .22);
+}
+
+.button-primary:hover {
+    background: var(--color-primary-dark);
+    box-shadow:
+        0 14px 30px rgba(56, 88, 214, .3);
+}
+
+.button-quiet {
+    color: var(--color-text);
+    background: #eaecf3;
+}
+
+.button-quiet:hover {
+    background: #dfe3ef;
+}
+
+/* Hero meta */
+
+.hero-meta {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 65px;
+    color: #8991a3;
+    font-size: .66rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+}
+
+.meta-line {
+    width: 62px;
+    height: 1px;
+    background: #cbd0dd;
+}
+
+.avatar-shape {
+    width: 220px;
+    height: 220px;
+    margin: 30px auto;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow:
+        0 0 0 8px #ffffff,
+        0 0 0 11px var(--color-primary);  /* lingkaran luar */
+}
+
+.avatar-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.5);          /* zoom */
+    transform-origin: 86% 60%;      /* mengarah ke wajah */
+}
+
+/* =========================================
+   4. HERO ILLUSTRATION
+========================================= */
+
+.hero-art {
+    min-height: 420px;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.art-card {
+    position: relative;
+    z-index: 2;
+    width: min(340px, 82%);
+    padding: 20px;
+    border: 1px solid rgba(255,255,255,.8);
+    border-radius: 26px;
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #edf0ff);
+    box-shadow: var(--shadow);
+    transform: rotate(5deg);
+    animation: float-in 1s ease both;
+}
+
+.art-card-top,
+.art-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    color: #8a92a9;
+    font-size: .58rem;
+    font-weight: 800;
+    letter-spacing: .1em;
+}
+
+.art-card-top span:last-child {
+    color: var(--color-primary);
+}
+
+.avatar-shape {
+    width: 190px;
+    height: 190px;
+    display: grid;
+    place-items: center;
+    margin: 34px auto 24px;
+    border-radius: 48% 52% 43% 57%;
+    color: white;
+    background: linear-gradient(
+        145deg,
+        #6c83f0,
+        #344fca);
+    font-family: var(--font-heading);
+    font-size: 6rem;
+    font-weight: 800;
+}
+
+.avatar-shape span {
+    color: #c9d2ff;
+}
+
+.art-caption {
+    margin-bottom: 32px;
+    text-align: center;
+    color: #77809a;
+    font-size: .86rem;
+    line-height: 1.5;
+}
+
+.art-caption strong {
+    color: var(--color-text);
+    font-size: 1rem;
+}
+
+.art-card-bottom {
+    padding-top: 15px;
+    border-top: 1px solid #e1e5f2;
+}
+
+/* Decorative orbit */
+
+.art-orbit {
+    position: absolute;
+    border: 1px solid #d9def6;
+    border-radius: 50%;
+}
+
+.orbit-one {
+    width: 390px;
+    height: 390px;
+}
+
+.orbit-two {
+    width: 470px;
+    height: 300px;
+    transform: rotate(-35deg);
+}
+
+/* Floating labels */
+
+.floating-tag {
+    position: absolute;
+    z-index: 3;
+    padding: 10px 15px;
+    border: 1px solid #e7e9f4;
+    border-radius: 12px;
+    background: white;
+    box-shadow:
+        0 12px 30px rgba(40, 55, 110, .09);
+    color: #4c587d;
+    font-size: .68rem;
+    font-weight: 800;
+}
+
+.tag-code {
+    top: 62px;
+    left: -4px;
+    transform: rotate(-7deg);
+}
+
+.tag-idea {
+    right: 5px;
+    bottom: 45px;
+    transform: rotate(-7deg);
+}
+
+.sparkle {
+    position: absolute;
+    color: #7388ed;
+}
+
+.sparkle-one {
+    top: 35px;
+    right: 50px;
+    font-size: 2rem;
+}
+
+.sparkle-two {
+    bottom: 40px;
+    left: 40px;
+    color: #f3b85b;
+    font-size: 1.6rem;
+}
+
+/* =========================================
+   5. INTRO STRIP
+========================================= */
+
+/* INTRO STRIP */
+.intro-strip {
+    width: 100%;
+    overflow: hidden;       /* memotong teks yang keluar batas */
+    color: white;
+    background: var(--color-primary);
+}
+
+.strip-track {
+    display: flex;
+    width: max-content;
+    animation: jalan 20s linear infinite;
+}
+
+.strip-group {
+    min-height: 54px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding-right: 40px;
+    white-space: nowrap;
+    font-size: .65rem;
+    font-weight: 800;
+    letter-spacing: .14em;
+}
+
+.strip-star {
+    color: #cbd4ff;
+    font-size: 1rem;
+}
+
+@keyframes jalan {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
+
