@@ -1,5 +1,61 @@
-.hero {
-    background:
-        linear-gradient(rgba(247, 248, 252, 0.6), rgba(247, 248, 252, 0.6)),
-        url("img/background.jpg") center / cover no-repeat;
+/* =========================================
+   1. ROOT & RESET
+========================================= */
+
+:root {
+    --color-bg: #f7f8fc;
+    --color-surface: #ffffff;
+    --color-text: #172033;
+    --color-muted: #687187;
+    --color-primary: #3858d6;
+    --color-primary-dark: #2945b5;
+    --color-soft: #e9edff;
+    --color-line: #e4e7f0;
+    --font-body: "DM Sans", sans-serif;
+    --font-heading: "Manrope", sans-serif;
+    --container: 1120px;
+    --radius: 22px;
+    --shadow:
+        0 24px 70px rgba(32, 48, 100, .10);
 }
+
+*{
+    margin:0;
+    padding:0;  
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input,textarea {
+    font: inherit;
+}
+
+.container {
+    width: min(var(--container), calc(100% - 48px));
+    margin-inline: auto;
+}
+
+.section {
+    padding: 108px 0;
+}
+
+.accent-text {
+    color: var(--color-primary);
+}
+
