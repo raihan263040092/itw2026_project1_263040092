@@ -59,3 +59,85 @@ button, input,textarea {
     color: var(--color-primary);
 }
 
+/* =========================================
+   2. HEADER & NAVIGATION
+========================================= */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(247, 248, 252, .93);
+    border-bottom: 1px solid var(--color-line);
+    backdrop-filter: blur(16px);
+}
+
+.nav-wrap {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-heading);
+    font-size: 1.08rem;
+    font-weight: 800;
+    letter-spacing: -.06em;
+}
+
+.brand-mark {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    color: white;
+    background: var(--color-primary);
+}
+
+.brand-dot {
+    color: var(--color-primary);
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    font-size: .88rem;
+    font-weight: 600;
+}
+
+.navigation a {
+    color: #596176;
+    transition:
+        color .25s ease,
+        transform .25s ease;
+}
+
+.navigation a:hover {
+    color: var(--color-primary);
+    transform: translateY(-2px);
+}
+
+.navigation .nav-contact {
+    padding: 11px 17px;
+    color: white;
+    background: var(--color-text);
+    border-radius: 999px;
+}
+
+.navigation .nav-contact:hover {
+    color: white;
+    background: var(--color-primary);
+}
+
+/* Hamburger menu */
+
+.nav-toggle,
+.menu-button {
+    display: none;
+}
