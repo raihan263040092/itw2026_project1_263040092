@@ -1472,7 +1472,6 @@ button, input,textarea {
 
 }
 
-
 /* =========================================
    15. SMALL MOBILE 360px
 ========================================= */
@@ -1648,4 +1647,16 @@ button, input,textarea {
         transition-duration: .01ms !important;
     }
 
+}
+
+/* =========================================
+   18. BERANDA + STRIP PAS SATU LAYAR
+========================================= */
+
+@media (min-width: 901px) {
+    .hero {
+        min-height: calc(100vh - 133px);
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
 }
