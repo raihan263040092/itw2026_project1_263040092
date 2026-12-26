@@ -920,3 +920,277 @@ button, input,textarea {
     font-size: .75rem;
 }
 
+/* =========================================
+   9. CONTACT SECTION
+========================================= */
+
+.contact-section {
+    color: white;
+    background: #17213d;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    align-items: center;
+    gap: 85px;
+}
+
+.contact-copy .eyebrow {
+    color: #aab8ff;
+}
+
+.contact-copy h2 {
+    max-width: 470px;
+}
+
+.contact-copy .accent-text {
+    color: #9eafff;
+}
+
+.contact-copy > p:not(.eyebrow) {
+    max-width: 420px;
+    margin: 22px 0;
+    color: #bdc5d8;
+}
+
+.email-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #677394;
+    font-weight: 700;
+}
+
+.email-link span {
+    color: #aab8ff;
+}
+
+.social-links {
+    display: flex;
+    gap: 22px;
+    margin-top: 40px;
+    color: #bdc5d8;
+    font-size: .82rem;
+}
+
+.social-links a {
+    transition: color .2s ease;
+}
+
+.social-links a:hover {
+    color: white;
+}
+
+/* =========================================
+   10. CONTACT FORM
+========================================= */
+
+.contact-form {
+    padding: 30px;
+
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 22px;
+
+    background: #202c4c;
+}
+
+.form-top {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+
+    color: #aab8ff;
+
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .14em;
+}
+
+.form-top span:last-child {
+    font-size: 1.1rem;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #e5e9f4;
+
+    font-size: .78rem;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+
+    padding: 13px 14px;
+
+    border: 1px solid #465273;
+    border-radius: 10px;
+
+    outline: none;
+
+    color: white;
+    background: #192440;
+
+    font-size: .85rem;
+
+    transition:
+        border .2s ease,
+        box-shadow .2s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #8590aa;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #9eafff;
+
+    box-shadow:
+        0 0 0 3px rgba(158,175,255,.13);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-button {
+    width: 100%;
+    margin-top: 3px;
+}
+
+.form-note {
+    margin-top: 12px;
+
+    color: #9ca8c3;
+    font-size: .68rem;
+}
+
+
+/* =========================================
+   11. FOOTER
+========================================= */
+
+.site-footer {
+    padding: 26px 0;
+    color: #aab3c8;
+    background: #111a31;
+}
+
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-inner .brand {
+    color: white;
+}
+
+.footer-inner p,
+.copyright,
+.back-top {
+    font-size: .72rem;
+}
+
+.copyright {
+    color: #77829e;
+    letter-spacing: .1em;
+}
+
+.back-top {
+    transition: color .2s ease;
+}
+
+.back-top:hover {
+    color: white;
+}
+
+/* =========================================
+   12. ANIMATION
+========================================= */
+
+@keyframes float-in {
+
+    from {
+        opacity: 0;
+        transform: translateY(24px) rotate(1deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) rotate(5deg);
+    }
+
+}
+
+/* =========================================
+   13. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .section {
+        padding: 82px 0;
+    }
+
+    .hero-grid {
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.8rem, 7vw, 4.5rem);
+    }
+
+    .hero-art {
+        min-height: 360px;
+    }
+
+    .art-card {
+        width: 290px;
+    }
+
+    .avatar-shape {
+        width: 155px;
+        height: 155px;
+        font-size: 5rem;
+    }
+
+    .orbit-one {
+        width: 330px;
+        height: 330px;
+    }
+
+    .orbit-two {
+        width: 390px;
+        height: 250px;
+    }
+
+    .section-grid,
+    .contact-grid {
+        gap: 45px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-inner {
+        flex-wrap: wrap;
+    }
+
+}
+
