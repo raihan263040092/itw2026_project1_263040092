@@ -622,10 +622,11 @@ button, input,textarea {
 
 .skill-level {
     color: var(--color-primary);
-    font-size: .57rem;
+    font-size: 8px;
     font-weight: 800;
     letter-spacing: .08em;
 }
+
 
 /* =========================================
    8. PROJECT SECTION
