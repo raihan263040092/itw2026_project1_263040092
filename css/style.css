@@ -1669,7 +1669,7 @@ button, input,textarea {
 }
 
 /* 19. BERANDA PAS SATU LAYAR DI HP */
-@media (max-width: 650px) {
+@media (max-width: 560px) {
     .hero {
         min-height: 600px;
         padding-top: 16px;
