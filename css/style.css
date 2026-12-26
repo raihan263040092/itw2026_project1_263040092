@@ -1667,3 +1667,33 @@ button, input,textarea {
     .avatar-shape { width: 170px; height: 170px; margin: 22px auto 18px; }
     .art-caption { margin-bottom: 18px; }
 }
+
+/* 19. BERANDA PAS SATU LAYAR DI HP */
+@media (max-width: 650px) {
+    .hero {
+        min-height: calc(100vh - 123px);
+        min-height: calc(100svh - 123px);  /* memperhitungkan address bar HP */
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+    .hero-grid { gap: 14px; }
+    .eyebrow { margin-bottom: 8px; }
+    .hero h1 { font-size: 2.5rem; }
+    .hero-description { margin: 10px 0 14px; font-size: .85rem; line-height: 1.5; }
+    .button { min-height: 42px; padding: 0 18px; }
+
+    /* sembunyikan hiasan */
+    .hero-meta,
+    .floating-tag,
+    .art-orbit,
+    .sparkle,
+    .art-card-top,
+    .art-card-bottom { display: none; }
+
+    /* kartu foto diperkecil */
+    .hero-art { min-height: 0; margin-top: 0; }
+    .art-card { width: 220px; padding: 12px; }
+    .avatar-shape { width: 120px; height: 120px; margin: 12px auto 16px; }
+    .art-caption { margin-bottom: 0; }
+}
