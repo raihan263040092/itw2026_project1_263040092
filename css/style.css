@@ -1668,3 +1668,29 @@ button, input,textarea {
     .art-caption { margin-bottom: 18px; }
 }
 
+/* 19. BERANDA PAS SATU LAYAR DI HP */
+@media (max-width: 650px) {
+    .hero {
+        min-height: 600px;
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+    .hero-grid { gap: 14px; }
+    .eyebrow { margin-bottom: 8px; font-size: 11px; }
+    .hero h1 { font-size: 36px; }
+    .hero-description { margin: 10px 0 14px; font-size: 13px; line-height: 20px; }
+    .button { min-height: 40px; padding: 0 18px; font-size: 13px; }
+
+    .hero-meta,
+    .floating-tag,
+    .art-orbit,
+    .sparkle,
+    .art-card-top,
+    .art-card-bottom { display: none; }
+
+    .hero-art { min-height: 0; margin-top: 0; }
+    .art-card { width: 220px; padding: 12px; }
+    .avatar-shape { width: 110px; height: 110px; margin: 10px auto 14px; }
+    .art-caption { margin-bottom: 0; }
+}
