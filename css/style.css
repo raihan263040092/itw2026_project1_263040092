@@ -505,6 +505,8 @@ button, input,textarea {
 
 /* About facts */
 
+/* About facts */
+
 .about-facts {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -517,6 +519,19 @@ button, input,textarea {
     border: 1px solid var(--color-line);
     border-radius: 15px;
     background: rgba(255,255,255,.55);
+
+    /* Efek gerakan */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.about-facts div:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.10);
+}
+
+.about-facts div:active {
+    transform: scale(0.95);
 }
 
 .about-facts strong {
@@ -531,7 +546,6 @@ button, input,textarea {
     color: var(--color-muted);
     font-size: .72rem;
 }
-
 /* =========================================
    7. SKILLS SECTION
 ========================================= */
