@@ -847,7 +847,7 @@ button, input,textarea {
     margin: 15px 0;
     color: #45372d;
     font-family: var(--font-heading);
-    font-size: 1.8rem;
+    font-size: 15PX;
     font-weight: 800;
     line-height: .95;
 }
