@@ -1527,3 +1527,7 @@ button, input,textarea {
     .avatar-shape { width: 110px; height: 110px; margin: 10px auto 14px; }
     .art-caption { margin-bottom: 0; }
 }
+
+@media (orientation: portrait) {
+    .hero { min-height: 0; }
+}
