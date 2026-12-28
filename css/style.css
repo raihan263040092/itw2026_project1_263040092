@@ -1528,6 +1528,3 @@ button, input,textarea {
     .art-caption { margin-bottom: 0; }
 }
 
-@media (orientation: portrait) {
-    .hero { min-height: 0; }
-}
