@@ -744,54 +744,7 @@ button, input,textarea {
     }
 }
 
-/* Project 2 */
-
-.image-two {
-    display: grid;
-    place-items: center;
-    gap: 18px;
-    background: #dff0e9;
-}
-
-.diagram {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    color: #286e57;
-    font-size: .72rem;
-    font-weight: 800;
-}
-
-.diagram b {
-    color: #65a88d;
-    font-size: 1.25rem;
-    line-height: 1.5;
-}
-
-.image-two > small {
-    color: #43856e;
-    font-size: .6rem;
-    font-weight: 800;
-    letter-spacing: .15em;
-}
-
 /* Project 3 */
-
-.image-three {
-    display: grid;
-    place-items: center;
-    background: #f6e8d8;
-}
-
-.doc-sheet {
-    width: 180px;
-    min-height: 190px;
-    padding: 18px;
-    transform: rotate(-5deg);
-    background: #fffdf9;
-    box-shadow:
-        0 15px 30px rgba(95, 65, 34, .13);
-}
 
 .doc-sheet span {
     color: #bd7b42;
@@ -820,21 +773,6 @@ button, input,textarea {
 
 .doc-sheet i:last-child {
     width: 65%;
-}
-
-.doc-sticker {
-    position: absolute;
-    right: 14%;
-    bottom: 20%;
-    padding: 13px;
-    transform: rotate(8deg);
-    border-radius: 50%;
-    color: white;
-    background: #d98c4e;
-    font-size: .55rem;
-    font-weight: 800;
-    line-height: 1.3;
-    text-align: center;
 }
 
 /* Project descriptions */
@@ -885,10 +823,15 @@ button, input,textarea {
     background: var(--color-primary);
 }
 
-.project-disclaimer {
-    margin-top: 28px;
-    color: #858da0;
-    font-size: .75rem;
+.project-card:not(.project-large) .project-image {
+    height: 245px;
+}
+
+.project-card:not(.project-large) .project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: top;
 }
 
 /* =========================================
