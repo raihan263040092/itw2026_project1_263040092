@@ -3,7 +3,7 @@ NIM : 263040092
 Kelas: B
 Live: https://raihan263040092.github.io/itw2026_project1_263040092/
 
-## Deskripsi
+Deskripsi
 Website ini merupakan portofolio pribadi yang dibuat sebagai bagian dari Tugas Besar mata kuliah Internet dan Teknologi Web.
 Website ini memperkenalkan profil diri, latar belakang, minat, keahlian, serta beberapa karya dan proyek yang pernah dikerjakan selama proses pembelajaran.
 Portofolio ini dibuat untuk memperkenalkan diri sebagai mahasiswa Teknik Informatika yang memiliki ketertarikan pada dunia teknologi, desain web, dan pengembangan digital.
@@ -16,8 +16,8 @@ Website ini terdiri dari lima section utama:
 4. Projects – Menampilkan beberapa karya dan proyek pembelajaran.
 5. Contact – Menyediakan formulir kontak serta tautan media sosial.
 
-## Desain
-### Palet Warna
+Desain
+Palet Warna
 Website menggunakan kombinasi warna yang sederhana dan modern untuk menciptakan tampilan yang bersih, nyaman, dan profesional.
 
 | Warna | Kode Hex | Penggunaan |
@@ -33,12 +33,12 @@ Website menggunakan kombinasi warna yang sederhana dan modern untuk menciptakan 
 Alasan pemilihan warna:
 Warna biru dipilih sebagai warna utama karena memberikan kesan modern, profesional, dan berkaitan dengan dunia teknologi. Warna putih dan abu-abu muda digunakan untuk menciptakan tampilan yang bersih serta menjaga kenyamanan membaca.
 
-### Tipografi
+Tipografi
 Website menggunakan dua jenis font:
 DM Sans – Digunakan untuk teks utama karena memiliki bentuk yang sederhana dan mudah dibaca.
 Manrope – Digunakan untuk heading dan judul agar tampilan lebih tegas, modern, dan memiliki karakter visual.
 
-### Layout dan Tampilan
+Layout dan Tampilan
 Desain website menggunakan kombinasi Flexbox dan CSS Grid untuk mengatur tata letak elemen.
 Beberapa penerapan desain yang digunakan:
 - Navigasi menggunakan posisi sticky agar tetap terlihat ketika halaman di-scroll.
@@ -48,7 +48,7 @@ Beberapa penerapan desain yang digunakan:
 - Media query digunakan untuk menyesuaikan tampilan pada berbagai ukuran layar.
 - Transition dan animation digunakan untuk memberikan interaksi visual yang lebih menarik.
 
-## Kredit Aset
+Kredit Aset
 Beberapa aset visual yang digunakan dalam website:
 - Foto profil: Foto pribadi Raihan (`img/raihan.webp`).
 - Gambar desain grafis: Karya desain pribadi (`img/desain-grafis.jpg`).
@@ -56,7 +56,7 @@ Beberapa aset visual yang digunakan dalam website:
 - Gambar proyek website: Screenshot hasil latihan website (`img/website-windah.jpg`).
 - Font: DM Sans dan Manrope (Google Fonts, jika menggunakan sumber tersebut).
 
-## AI Log
+AI Log
 Penggunaan AI dilakukan sebagai bantuan dalam proses pembelajaran, pengembangan ide, penjelasan kode, dan perbaikan tampilan website.
 
 | Tool | Untuk Apa | Yang Saya Ambil |
@@ -67,7 +67,7 @@ Penggunaan AI dilakukan sebagai bantuan dalam proses pembelajaran, pengembangan 
 | ChatGPT | Membantu mengevaluasi tampilan website | Saran perbaikan desain dan tata letak |
 
 
-## Bonus yang Diklaim
+Bonus yang Diklaim
 - Bonus responsivitas: Tampilan website menyesuaikan ukuran layar desktop, tablet, dan smartphone.
 - Bonus animasi: Menggunakan CSS transition dan `@keyframes` untuk memberikan efek animasi pada elemen website.
 
